@@ -1,0 +1,179 @@
+.box{
+  background-color: #000000;
+  height: 1000px;
+  color: #fff;
+}
+
+.icon_img {
+  color: #fff;
+  position: absolute;
+  margin-left: 655px;
+}
+
+.logo_img {
+  width: 200px;
+  height: 100px;
+}
+
+.serach-input {
+  width: 400px;
+  height: 38px;
+  background-color: #000000;
+  color: #fff;
+  border-radius: 0px;
+  border: 1px solid gray;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.icon-nav {
+  margin-left: 20px;
+}
+
+.profile-link {
+  border: 1px solid #4a4a4a;
+  margin-top: -10px;
+}
+
+.nav-icon {
+  margin-left: 32px;  
+}
+
+.nav-img {
+  display: flex;
+}
+
+.btn-katalog {
+  width: 110px;
+  height: 40px;
+  background-color: #FF0096;
+  border: #FF0096;
+  color: #fff;
+}
+
+.nav-text {
+  margin-top: 10px;
+}
+
+.icon-profile {
+  width: 50px;
+  height: 50px;
+  background-color: #4a4a4a;
+  margin-top: -15px;
+  margin-left: -20px;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-text_one {
+  margin-top: 10px;
+  text-decoration-line: underline;
+  color: #FF0096;
+}
+/*  */
+
+.lin {
+  width: 100%;
+  height: 1px;
+  background-color: #FF0096;
+}
+
+.accordion {
+  border-top: #fff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*  */
+footer {
+  background-color: #141414;
+}
+
+.footer-box {
+  color: #fff;
+  padding: 10px 0px;
+}
+
+.upg {
+  display: flex;
+  align-items: center;
+}
+
+.footer-img {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  top: 1070px;
+  left: 140px;
+}
+
+.upg-item {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  margin-left: 150px;
+  margin-top: 70px;
+  margin-left: 300px;
+}
+
+.upg-list {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+
+.list {
+  width: 100%;
+  height: 1px;
+  background-color: #FF0096;
+}
+
+.icon-list {
+  display: flex;
+  align-items: center;
+}
+
+.icon-text {
+  margin-top: 15px;
+  margin-left: 15px;
+}
+
+.icon-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 130px;
+}
